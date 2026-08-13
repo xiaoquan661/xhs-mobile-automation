@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "xhs-mobile-automation"
+version = "0.1.0"
+description = "Standalone, safety-gated Xiaohongshu Android automation"
+readme = "README_CN.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "adbutils==2.12.0",
+  "uiautomator2==3.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.4,<9",
+  "ruff>=0.16,<0.17",
+]
+
+[project.scripts]
+xhs-mobile = "xhs_mobile.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/xhs_mobile"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["xhs_mobile"]
+

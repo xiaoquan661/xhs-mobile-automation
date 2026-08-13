@@ -1,0 +1,7 @@
+[streaming]
+target_count = 3
+initial_swipes_min = 1
+initial_swipes_max = 4
+interval_seconds_min = 8.0
+interval_seconds_max = 15.0
+next_video_strategy = "home_restart"

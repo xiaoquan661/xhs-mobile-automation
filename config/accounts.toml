@@ -1,0 +1,14 @@
+[[accounts]]
+account_ref = "ACC01"
+expected_nickname = "凌琳"
+expected_xhs_id = "49214027540"
+
+[[accounts]]
+account_ref = "ACC02"
+expected_nickname = "爱意永不冬眠"
+expected_xhs_id = "95611443906"
+
+[[accounts]]
+account_ref = "ACC03"
+expected_nickname = "学远"
+expected_xhs_id = "95448568117"

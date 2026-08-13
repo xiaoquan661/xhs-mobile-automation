@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+
+# 本项目的运行数据必须位于 %LOCALAPPDATA%\XhsMobileAutomation，
+# 如果误生成到源码目录则不允许进入版本库。
+runs/
+logs/
+screenshots/
+ui-dumps/
+device-state/
+*.xml
+*.png
+
+.vscode/*.local.json
+
